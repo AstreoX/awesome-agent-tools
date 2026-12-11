@@ -97,6 +97,7 @@ This distinguishes agents from simple chatbots or single-turn LLM applications.
 - [Agency Swarm](https://github.com/VRSEN/agency-swarm) - Open-source framework for creating collaborative swarms of AI agents.
 - [Magentic-One](https://github.com/microsoft/autogen/tree/main/python/packages/autogen-magentic-one) - Microsoft's generalist multi-agent system for solving complex tasks.
 - [Langtrace](https://github.com/Scale3-Labs/langtrace) - Open-source observability for multi-agent LLM applications.
+- [Orkas](https://github.com/Orkas-AI/Orkas) - Desktop workspace where Commander coordinates specialist AI agents on research and deliverables from shared project files.
 
 ## Code Agents
 
