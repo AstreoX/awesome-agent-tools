@@ -187,6 +187,7 @@ This distinguishes agents from simple chatbots or single-turn LLM applications.
 - [AgentOps](https://github.com/AgentOps-AI/agentops) - Python SDK for AI agent monitoring, testing, and replay analytics.
 - [OpenLLMetry](https://github.com/traceloop/openllmetry) - Open-source observability for LLMs based on OpenTelemetry.
 - [Pydantic Logfire](https://github.com/pydantic/logfire) - Observability platform with first-class support for Pydantic and LLM applications.
+- [NeoMundi](https://neomundi.io/product/) - Measures AI responses at runtime and produces signed evaluation records that reviewers can verify.
 
 ## Agent Evaluation & Testing
 
