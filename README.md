@@ -131,6 +131,7 @@ This distinguishes agents from simple chatbots or single-turn LLM applications.
 - [Instructor](https://github.com/jxnl/instructor) - Structured output library making function calling reliable.
 - [Outlines](https://github.com/dottxt-ai/outlines) - Structured text generation for reliable tool use.
 - [NPI](https://github.com/npi-ai/npi) - Tool-use API platform enabling agents to operate various software tools.
+- [Toolardo Agent](https://github.com/toolardocom/toolardo-agent) - Model-independent Agent Skill and Python client providing on-demand access to hosted document, data, media and scientific processing tools with file-based results.
 
 ## Model Context Protocol (MCP)
 
