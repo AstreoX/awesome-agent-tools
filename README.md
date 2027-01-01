@@ -151,7 +151,7 @@ This distinguishes agents from simple chatbots or single-turn LLM applications.
 - [Smithery](https://smithery.ai/) - Registry and marketplace for discovering and deploying MCP servers.
 - [Glama](https://glama.ai/mcp/servers) - MCP server discovery and directory platform.
 - [mcpx](https://github.com/ArcadeAI/mcpx) - Runner for MCP servers with one-command install and run.
-- [Statsnet](https://github.com/usenetstate/statsnet-mcp) - Background check any company in the world: registration, executives, courts and finances. Remote MCP: https://statsnet.co/mcp
+- [Statsnet](https://github.com/statsnethq/statsnet-mcp) - Hosted MCP server for company background checks, including registration, executives, courts and finances.
 
 ## Agent Memory
 
@@ -207,7 +207,7 @@ This distinguishes agents from simple chatbots or single-turn LLM applications.
 - [DeepEval](https://github.com/confident-ai/deepeval) - LLM evaluation framework with 14+ metrics.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - Tool for testing and evaluating LLM outputs.
 - [TauBench](https://github.com/sierra-research/tau-bench) - Benchmark for evaluating tool-agent-user interactions in real-world domains.
-- [ClawBench](https://github.com/TIGER-AI-Lab/ClawBench) - Open-source benchmark for browser agents on 283 everyday tasks across 163 live production websites, with execution traces and safe submission interception.
+- [ClawBench](https://github.com/TIGER-AI-Lab/ClawBench) - Open-source benchmark for browser agents on everyday tasks across live production websites, with execution traces and safe submission interception.
 - [Agent-as-a-Judge](https://github.com/metauto-ai/agent-as-a-judge) - Using agents to evaluate agent outputs.
 
 ## Agent Security & Guardrails
