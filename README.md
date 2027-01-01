@@ -97,6 +97,7 @@ This distinguishes agents from simple chatbots or single-turn LLM applications.
 - [Agency Swarm](https://github.com/VRSEN/agency-swarm) - Open-source framework for creating collaborative swarms of AI agents.
 - [Magentic-One](https://github.com/microsoft/autogen/tree/main/python/packages/autogen-magentic-one) - Microsoft's generalist multi-agent system for solving complex tasks.
 - [Langtrace](https://github.com/Scale3-Labs/langtrace) - Open-source observability for multi-agent LLM applications.
+- [Plex AI](https://github.com/pnetcloud/plex-ai) - Configures specialist roles and per-role model profiles for coordinated work in Codex, Claude Code, and Antigravity.
 
 ## Code Agents
 
